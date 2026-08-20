@@ -1,6 +1,6 @@
 # Together Ledger（共帳）使用指南
 
-Together Ledger 是提供 Android App 與網頁版的共享記帳工具。使用者以同一組電子信箱與密碼登入後，可在不同裝置查看相同的帳本、成員、收支與規劃資料。Android App 適合隨手記帳與接收提醒；網頁版則適合電腦與 iOS 裝置進行檢視和管理。
+Together Ledger 是提供 Android App 與可加入主畫面的網頁版（PWA）的共享記帳工具。使用者以同一組電子信箱與密碼登入後，可在不同裝置查看相同的帳本、成員、收支與規劃資料。Android App 適合隨手記帳；網頁版則適合電腦與 iOS 裝置進行檢視和管理。
 
 > 本服務不會建立範例帳本、預設交易或虛構資料。第一次使用時，請從「我的帳本」建立空白帳本，或以邀請碼加入既有帳本。
 
@@ -26,7 +26,7 @@ Together Ledger 是提供 Android App 與網頁版的共享記帳工具。使用
 
 | 平台 | 使用入口 | 適合情境 |
 | --- | --- | --- |
-| Android App | [GitHub Releases](https://github.com/ben880320-boop/together-ledger/releases) | 日常記帳、原生通知、收據掃描與 Android 更新。 |
-| 網頁版 | [Together Ledger 網頁版](https://togetherapp-hdbmsjkf.manus.space) | 電腦、iOS 或尚未安裝 App 的使用者。 |
+| Android App | [GitHub Releases](https://github.com/ben880320-boop/together-ledger/releases) | 日常記帳、收據掃描與 Android 更新。 |
+| 網頁版／PWA | [Together Ledger 網頁版](https://togetherapp-hdbmsjkf.manus.space) | 電腦、iOS 或尚未安裝 App 的使用者；可加入裝置主畫面。 |
 
-目前跨平台發布版本為 **1.2.9.1**。此版新增可在設定中修改帳本圖示、即時收支更新、月總／分類預算 80%／100% 提醒與通知投遞診斷。完整更新內容請參閱 [更新與疑難排解](更新與疑難排解)。
+目前跨平台發布版本為 **1.2.9.2**。網頁版已支援 PWA 主畫面安裝、公開介面離線快取與新版重新載入提示；通知與預算門檻提醒目前暫停。完整更新內容請參閱 [更新與疑難排解](更新與疑難排解)。
