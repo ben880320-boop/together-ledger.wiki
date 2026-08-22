@@ -9,7 +9,7 @@ Together Ledger 是提供 Android App、網頁版與 PWA 的共享記帳工具�
 | [開始使用](開始使用) | 註冊、登入、選擇平台與建立第一個帳本。 |
 | [帳本與成員](帳本與成員) | 建立、圖示、邀請、加入、成員角色與退出帳本。 |
 | [收支、月曆與結算](收支月曆與結算) | 記錄收支、分攤、編輯、月曆與結算。 |
-| [通知與個人設定](通知與個人設定) | Android 通知權限、提醒偏好、外觀與帳號設定。 |
+| [通知與個人設定](通知與個人設定) | 通知功能目前暫時停用；可查看外觀、帳號與其他個人設定。 |
 | [更新與疑難排解](更新與疑難排解) | 官方 APK 更新、版本確認與常見問題。 |
 
 ## 使用順序
@@ -26,7 +26,7 @@ Together Ledger 是提供 Android App、網頁版與 PWA 的共享記帳工具�
 
 | 平台 | 使用入口 | 適合情境 |
 | --- | --- | --- |
-| Android App | [GitHub Releases](https://github.com/ben880320-boop/together-ledger/releases) | 日常記帳、原生通知、收據掃描與 Android 更新。 |
+| Android App | [GitHub Releases](https://github.com/ben880320-boop/together-ledger/releases) | 日常記帳、收據掃描與 Android 更新。 |
 | 網頁版 | [Together Ledger 網頁版](https://togetherapp-hdbmsjkf.manus.space) | 電腦、iOS 或尚未安裝 App 的使用者。 |
 
 目前跨平台發布版本為 **v1.3.6**（Android versionCode 29）。此版強化 Android 帳本冷啟動與暫時網路失敗時的重試／離線快照回復，統一 70 個帳本圖示（含「無圖示」）的顯示方式，並讓更新歷程只呈現該版本的對應說明。完整更新內容請參閱 [更新與疑難排解](更新與疑難排解) 或 [GitHub Releases](https://github.com/ben880320-boop/together-ledger/releases)。收入、支出、結算與預算門檻通知目前暫時停用。
