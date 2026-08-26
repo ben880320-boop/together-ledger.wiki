@@ -29,4 +29,6 @@ Together Ledger 是提供 Android App、網頁版與 PWA 的共享記帳工具�
 | Android App | [GitHub Releases](https://github.com/ben880320-boop/together-ledger/releases) | 日常記帳、收據掃描與 Android 更新。 |
 | 網頁版 | [Together Ledger 網頁版](https://togetherapp-hdbmsjkf.manus.space) | 電腦、iOS 或尚未安裝 App 的使用者。 |
 
-目前跨平台發布版本為 **v1.3.7**（Android versionCode 30）。建立或設定帳本時，Android、網頁與 PWA 都會固定顯示「不使用圖示」按鈕，並先顯示 12 個常用圖示；展開後可瀏覽完整 70 個圖示，且可使用「車」、「旅行」、「愛心」等中文情境詞搜尋。選擇無圖示後，帳本卡片與切換入口不會顯示預設圖示。完整更新內容請參閱 [更新與疑難排解](更新與疑難排解) 或 [GitHub Releases](https://github.com/ben880320-boop/together-ledger/releases)。收入、支出、結算與預算門檻通知目前暫時停用。
+目前跨平台發布版本為 **v1.3.19**（Android versionCode 42）。建立或設定帳本時，Android、網頁與 PWA 都會固定顯示「不使用圖示」按鈕，並先顯示 12 個常用圖示；展開後可瀏覽完整 70 個圖示，且可使用「車」、「旅行」、「愛心」等中文情境詞搜尋。選擇無圖示後，帳本卡片與切換入口不會顯示預設圖示。
+
+v1.3.19 強化「記住此裝置」：短效登入工作階段到期後，只有仍有效且已明確選擇記住裝置的 Firebase 身分，才可安全換發新的短效工作階段；系統不保存明碼密碼。暫時網路失敗不會清除記住裝置設定，但主動登出、帳戶刪除、明確身分失效或管理員撤銷所有登入後，仍必須重新登入。完整更新內容請參閱 [更新與疑難排解](更新與疑難排解) 或 [GitHub Releases](https://github.com/ben880320-boop/together-ledger/releases)。收入、支出、結算與預算門檻通知目前暫時停用。
